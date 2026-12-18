@@ -1,0 +1,3 @@
+[submodule "robomail"]
+	path = robomail
+	url = https://github.com/BaratiLab/robomail
